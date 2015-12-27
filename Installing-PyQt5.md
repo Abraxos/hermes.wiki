@@ -1,0 +1,61 @@
+# Installing PyQt5
+
+**Note, these instructions are specifically for Linux/OSX*
+
+### 1. Set up a virtualenv (highly recommended)
+
+**Install virtualenv if you haven't already.*
+```shell
+pip3 install virtualenv
+```
+
+```shell
+cd /path/to/your/virtualenv/dir/
+virtualenv --python=python3.5 .
+```
+
+### 2. Install Qt5
+
+http://www.qt.io/download-open-source/
+
+Note the path to the Qt directory.
+
+### 3. Download and install Sip
+
+https://riverbankcomputing.com/software/sip/download
+
+After unzipping:
+
+```shell
+cd sip-4.xx/
+python3 configure.py -d
+virtualenv/dir/lib/python3.5/site-packages --arch x86_64
+make
+sudo make install
+sudo make clean
+```
+
+### 4. Download and install PyQt5
+
+https://riverbankcomputing.com/software/pyqt/download5
+
+After unzipping:
+
+```shell
+cd PyQt-gpl-x.x.x/
+python3 configure.py --destdir virtualenv/dir/lib/python3.5/site-packages --qmake /path/to/Qt/5.5/clang_64/bin/qmake
+make
+sudo make install
+sudo make clean
+```
+
+
+**There may be a chance that the 'make' step failed due to a missing C header, which is most likely the qgeolocation.h file. The solution from the below link seemed to work for me. Basically, just copy the header file from the link the user gives into PyQt-gpl-x.x.x/QtPositioning/, and run the 'make' step again.*
+
+http://stackoverflow.com/questions/33446131/pyqt5-error-during-python3-configure-py-fatal-error-qgeolocation-h-file-no/33453675#33453675
+
+### 5. Test to see that it has installed correctly.
+
+```shell
+virtualenv/dir/bin/python -c "import PyQt5"
+```
