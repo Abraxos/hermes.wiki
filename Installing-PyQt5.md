@@ -60,5 +60,7 @@ http://stackoverflow.com/questions/33446131/pyqt5-error-during-python3-configure
 mydir/bin/python -c "import PyQt5"
 ```
 
+Nothing should happen. If you get an import exception, it hasn't been installed correctly.
+
 ### Other
 If you want to install qt5reactor, https://github.com/sunu/qt5reactor
