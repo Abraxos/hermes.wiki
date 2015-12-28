@@ -11,7 +11,7 @@ pip3 install virtualenv
 
 ```shell
 cd /path/to/your/virtualenv/dir/
-virtualenv --python=python3.5 .
+sudo virtualenv --python=python3.5 .
 ```
 
 ### 2. Install Qt5
