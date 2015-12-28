@@ -28,8 +28,7 @@ After unzipping:
 
 ```shell
 cd sip-4.xx/
-python3 configure.py -d
-virtualenv/dir/lib/python3.5/site-packages --arch x86_64
+python3 configure.py -d virtualenv/dir/lib/python3.5/site-packages --arch x86_64
 make
 sudo make install
 sudo make clean
