@@ -15,6 +15,16 @@ cd /path/to/mydir/
 sudo virtualenv --python=python3.5 .
 ```
 
+From now on, before working on anything python-related for this project, run this command
+```shell
+source /path/to/mydir/bin/activate
+```
+first. It will temporarily append the path of this environment's python executable to your system's $PATH variable. After you're done, you may run 
+```shell
+deactivate
+```
+to remove it.
+
 ### 2. Install Qt5
 
 http://www.qt.io/download-open-source/
