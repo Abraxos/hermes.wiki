@@ -1,4 +1,5 @@
 ### An Introduction to Asynchronous Programming and Twisted
 http://krondo.com/blog/?p=1209
 
-The title says it all and I'm finding it really helpful.
+### Events and Signals tutorial with pyqt
+http://zetcode.com/gui/pyqt4/eventsandsignals/
