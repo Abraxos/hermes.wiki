@@ -12,7 +12,7 @@ pip3 install virtualenv
 Say you want to set up your virtual environment in a directory called "mydir"
 ```shell
 cd /path/to/mydir/
-sudo virtualenv --python=python3.5 .
+sudo virtualenv --python=python3.4 .
 ```
 
 From now on, before working on anything python-related for this project, run this command
@@ -39,7 +39,7 @@ After unzipping:
 
 ```shell
 cd sip-4.xx/
-python3 configure.py -d mydir/lib/python3.5/site-packages --arch x86_64
+python3 configure.py -d mydir/lib/python3.4/site-packages --arch x86_64
 make
 sudo make install
 sudo make clean
@@ -53,7 +53,7 @@ After unzipping:
 
 ```shell
 cd PyQt-gpl-x.x.x/
-python3 configure.py --destdir mydir/lib/python3.5/site-packages --qmake /path/to/Qt/5.5/clang_64/bin/qmake
+python3 configure.py --destdir mydir/lib/python3.4/site-packages --qmake /path/to/Qt/5.5/clang_64/bin/qmake
 make
 sudo make install
 sudo make clean
