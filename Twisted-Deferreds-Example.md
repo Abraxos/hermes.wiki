@@ -8,7 +8,7 @@ _Notably there is also a function called `deferToThread` which allows us to prev
 
 ##Server
 
-```
+```python
 # Read username, output from non-empty factory, drop connections
 # Use deferreds, to minimize synchronicity assumptions
 from time import time
@@ -141,7 +141,7 @@ if __name__ == '__main__':
 
 ##Client
 
-```
+```python
 from os.path import isfile
 
 from Crypto.Hash import SHA256
